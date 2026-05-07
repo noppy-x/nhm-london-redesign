@@ -9,7 +9,14 @@ iconic exhibitions.
 ---
 
 ## 🦕 Live Demo
-**[comecurious.vercel.app](https://v0-nhm-london.vercel.app)**
+**[v0-nhm-london.vercel.app](https://v0-nhm-london.vercel.app)**
+
+---
+
+## 📸 Preview
+
+![Entry Screen](public/screenshot-1.png)
+![Cinematic Scene](public/screenshot-2.png)
 
 ---
 
